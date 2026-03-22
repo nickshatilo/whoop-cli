@@ -1,0 +1,8 @@
+{
+  "client_id": "YOUR_WHOOP_CLIENT_ID",
+  "client_secret": "YOUR_WHOOP_CLIENT_SECRET",
+  "redirect_uri": "http://localhost:8976/callback",
+  "auth_url": "https://api.prod.whoop.com/oauth/oauth2/auth",
+  "token_url": "https://api.prod.whoop.com/oauth/oauth2/token",
+  "scopes": "offline read:recovery read:cycles read:sleep read:workout read:profile read:body_measurement"
+}
